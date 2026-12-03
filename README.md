@@ -17,7 +17,6 @@
 ![CSS](https://img.shields.io/badge/CSS-3d3a35?style=flat&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-learning-3d3a35?style=flat&logo=javascript&logoColor=white)
 
-**Design & tools**
 
 **Design & tools**
 
@@ -30,12 +29,15 @@
 ![Shopify](https://img.shields.io/badge/Shopify-3d3a35?style=flat&logo=shopify&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-3d3a35?style=flat&logo=github&logoColor=white)
 
-## Projects
+## Currently learning
 
-### Project name (to replace)
-One sentence: what it does and who it is for.
-**Stack:** technologies used
-[Code](REPO_URL) · [Live demo](DEMO_URL)
+I'm training as a full-stack web developer at Technifutur. My program covers:
+
+- 🧱 Front-end: HTML, CSS, JavaScript, TypeScript, Angular, React
+- ⚙️ Back-end & databases: Node.js, PostgreSQL, MongoDB
+- 🚀 Workflow: UX analysis, CI/CD, DevSecOps
+
+🎯 **Coming in summer 2027:** my final training project.
 
 ## Get in touch
 
