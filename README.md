@@ -1,4 +1,4 @@
-![Sophie Lemperez, full-stack web developer in training](banner.png)Ang
+![Banner](banner.png)
 # Hi, I'm Sophie 👋
 
 > Graphic designer turned full-stack web developer in training, with a strong eye for UX. Master's in Visual Communication (ESA Saint-Luc Liège), now training at Technifutur.
