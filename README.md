@@ -19,7 +19,14 @@
 
 **Design & tools**
 
+**Design & tools**
+
 ![Figma](https://img.shields.io/badge/Figma-3d3a35?style=flat&logo=figma&logoColor=white)
+![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-3d3a35?style=flat)
+![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-3d3a35?style=flat)
+![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-3d3a35?style=flat)
+![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-3d3a35?style=flat)
+![Adobe XD](https://img.shields.io/badge/Adobe%20XD-3d3a35?style=flat)
 ![Shopify](https://img.shields.io/badge/Shopify-3d3a35?style=flat&logo=shopify&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-3d3a35?style=flat&logo=github&logoColor=white)
 
