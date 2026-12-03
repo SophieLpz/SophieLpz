@@ -1,8 +1,6 @@
-Graphic designer turned full-stack web developer in training, with a strong eye for UX. Master's in Visual Communication (ESA Saint-Luc Liège), now training at Technifutur.
-
 # Hi, I'm Sophie 👋
 
-> Full-stack web developer in training, with a master's degree in visual identity and a strong interest in UX.
+> Graphic designer turned full-stack web developer in training, with a strong eye for UX. Master's in Visual Communication (ESA Saint-Luc Liège), now training at Technifutur.
 
 ## About me
 
